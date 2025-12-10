@@ -70,6 +70,7 @@
 
         // 构建API URL
         const apiUrl = `http://localhost:20888/api/v1/ollama/generate_stream?model=deepseek-r1:1.5b&message=${encodeURIComponent(message)}`;
+
         // 使用EventSource接收流式响应
         const eventSource = new EventSource(apiUrl);
         let buffer = '';
