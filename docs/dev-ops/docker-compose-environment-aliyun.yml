@@ -1,5 +1,4 @@
 # docker-compose -f docker-compose-environment-aliyun.yml up -d
-version: '3'
 services:
   # 对话模型
   # ollama pull deepseek-r1:1.5b

@@ -13,11 +13,13 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
  * @date 2025/11/5 下午3:08
  */
 
+
 @Configurable
 @SpringBootApplication
 public class Application {
 
     public static void main(String[] args) {
         SpringApplication.run(Application.class, args);
+        
     }
 }

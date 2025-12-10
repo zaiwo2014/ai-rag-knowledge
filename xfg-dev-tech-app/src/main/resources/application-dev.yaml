@@ -26,6 +26,9 @@ spring:
       connection-timeout: 30000
       # 连接测试query
       connection-test-query: SELECT 1
+  ai:
+    ollama:
+      base-url: http://localhost:11434
 
 
 redis:
