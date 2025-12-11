@@ -52,7 +52,7 @@ public class OllamaController implements IAiEndpoint {
     @RequestMapping(value = "generate_stream", method = RequestMethod.GET,produces = MediaType.TEXT_EVENT_STREAM_VALUE)
     public Flux<ChatResponse> generateStream(@RequestParam("model") String model, @RequestParam("message") String message) {
 
-        SearchRequest request = SearchRequest.query(message).withTopK(5).withFilterExpression("knowledge == '知识库名称'");
+        SearchRequest request = SearchRequest.query(message).withTopK(5).withFilterExpression("knowledge == 'spring-grpc-study'");
 
         String SYSTEM_PROMPT = """
                 Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.

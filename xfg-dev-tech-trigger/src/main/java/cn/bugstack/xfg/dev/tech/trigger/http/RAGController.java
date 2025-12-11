@@ -89,7 +89,7 @@ public class RAGController implements IRAGEndpoint {
         return Response.<String>builder().code("0000").info("调用成功").build();
     }
 
-    @RequestMapping(value = "analyze_git_repository", method = RequestMethod.POST)
+    @RequestMapping(value = "analyze_git_repository", method = RequestMethod.GET)
     @Override
     public Response<String> analyzeGitRepository(@RequestParam String repoUrl, @RequestParam String userName, @RequestParam String token) throws Exception {
         String localPath = "./git-cloned-repo";

@@ -27,8 +27,19 @@ spring:
       # 连接测试query
       connection-test-query: SELECT 1
   ai:
+    azure:
+      openai:
+        endpoint: https://ai-voice-assistant-zengge.openai.azure.com/
+        api-key: CU2LC4A6kBrVknMkcA7xl4MAUctFCVbWIv8KM9k4O6tRUhZoeOGmJQQJ99BFACHYHv6XJ3w3AAABACOGAtH2
+        # 如果你使用 Azure 的模型部署名称，需要指定 deployment
+        chat:
+          options:
+            deployment-name: gpt-4o-mini       # ← 你的部署名称
+            temperature: 0.7
     ollama:
       base-url: http://localhost:11434
+    rag:
+      embed: nomic-embed-text
 
 
 redis:
