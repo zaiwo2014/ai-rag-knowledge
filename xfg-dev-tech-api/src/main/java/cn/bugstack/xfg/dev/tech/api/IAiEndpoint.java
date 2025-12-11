@@ -13,9 +13,9 @@ import reactor.core.publisher.Flux;
  */
 public interface IAiEndpoint {
 
-    ChatResponse generate(String model, String message);
+    ChatResponse generate(String model, String message,String ragTag);
 
 
-    Flux<ChatResponse> generateStream(String model, String message);
+    Flux<ChatResponse> generateStream(String model, String message,String ragTag);
 
 }

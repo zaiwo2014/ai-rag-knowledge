@@ -34,8 +34,8 @@ public class AzureOpenaiController implements IAiEndpoint {
 
     @Override
     @RequestMapping(value = "generate", method = RequestMethod.GET)
-    public ChatResponse generate(@RequestParam String model,@RequestParam String message) {
-        SearchRequest request = SearchRequest.query(message).withTopK(5).withFilterExpression("knowledge == 'spring-grpc-study'");
+    public ChatResponse generate(@RequestParam String model,@RequestParam String message,String ragTag) {
+        SearchRequest request = SearchRequest.query(message).withTopK(5).withFilterExpression("knowledge == " + "'" + ragTag + "'");
 
         String SYSTEM_PROMPT = """
                 Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.
@@ -58,8 +58,8 @@ public class AzureOpenaiController implements IAiEndpoint {
 
     @Override
     @RequestMapping(value = "generate_stream", method = RequestMethod.GET,produces = MediaType.TEXT_EVENT_STREAM_VALUE)
-    public Flux<ChatResponse> generateStream(String model, String message) {
-        SearchRequest request = SearchRequest.query(message).withTopK(5).withFilterExpression("knowledge == '知识库名称'");
+    public Flux<ChatResponse> generateStream(String model, String message,String ragTag) {
+        SearchRequest request = SearchRequest.query(message).withTopK(5).withFilterExpression("knowledge == " + "'" + ragTag + "'");
 
         String SYSTEM_PROMPT = """
                 Use the information from the DOCUMENTS section to provide accurate answers but act as if you knew this information innately.

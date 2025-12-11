@@ -31,14 +31,10 @@ import java.util.List;
 @RequestMapping("/api/v1/rag")
 public class RAGController implements IRAGEndpoint {
 
-    @Resource
-    private OllamaChatClient ollamaChatClient;
 
     @Resource
     private TokenTextSplitter tokenTextSplitter;
 
-    @Resource
-    private SimpleVectorStore simpleVectorStore;
 
     @Resource
     private PgVectorStore pgVectorStore;
