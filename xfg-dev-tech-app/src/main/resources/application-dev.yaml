@@ -29,8 +29,8 @@ spring:
   ai:
     azure:
       openai:
-        endpoint: https://ai-voice-assistant-zengge.openai.azure.com/
-        api-key: CU2LC4A6kBrVknMkcA7xl4MAUctFCVbWIv8KM9k4O6tRUhZoeOGmJQQJ99BFACHYHv6XJ3w3AAABACOGAtH2
+        endpoint:
+        api-key:
         # 如果你使用 Azure 的模型部署名称，需要指定 deployment
         chat:
           options:
